@@ -1,0 +1,6 @@
+// Ensure the new images are in the correct directory
+// Replace existing 907 images with the new ones
+// Rename new files to match the existing pattern (907-1.jpg to 907-5.jpg)
+// If you want to add new images, please specify the naming convention
+
+// Move new files to C:\Users\sirsi\Documents\semen\сайт\img\

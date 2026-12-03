@@ -111,9 +111,22 @@ p{margin:0}
 .sub{margin:38px 0 16px;font-size:19px}
 
 /* ---------- filter ---------- */
-.filter{display:flex;gap:6px;background:#fff;border:1px solid var(--line);padding:5px;border-radius:12px}
-.filter button{background:none;border:0;padding:9px 16px;border-radius:9px;font-weight:600;font-size:14px;color:#41506a}
+.filter{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border:1px solid var(--line);padding:5px;border-radius:12px}
+.filter button{background:none;border:0;padding:9px 14px;border-radius:9px;font-weight:600;font-size:14px;color:#41506a}
 .filter button.is-active{background:var(--navy);color:#fff}
+
+/* ---------- families ---------- */
+.fams{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fam{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--r);padding:24px;transition:.22s;color:inherit}
+.fam:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd8e5}
+.fam__ic{font-size:28px;line-height:1;margin-bottom:14px}
+.fam__num{position:absolute;right:18px;top:18px;font-size:11px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--yellow-d);background:#fdf3d6;padding:5px 9px;border-radius:6px}
+.fam h3{font-size:20px;margin-bottom:8px}
+.fam p{font-size:13.5px;color:var(--mut)}
+.fam__price{margin-top:16px;font-weight:700;font-size:14.5px;color:var(--navy)}
+.fam:hover .fam__price{color:var(--yellow-d)}
 
 /* ---------- model cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
@@ -280,6 +293,7 @@ table.cmp .cls{color:var(--mut)}
   .hero__pic::after{background:linear-gradient(180deg,rgba(11,31,54,.9) 0%,rgba(11,31,54,0) 45%)}
   .reels{grid-template-columns:1fr 1fr}
   .grid4{grid-template-columns:1fr 1fr}
+  .fams{grid-template-columns:1fr}
   .contacts{grid-template-columns:1fr}
   .m-grid{grid-template-columns:1fr}
   .trust__in{grid-template-columns:1fr 1fr}
@@ -292,7 +306,7 @@ table.cmp .cls{color:var(--mut)}
   .cards{grid-template-columns:1fr}
   .sec__head{align-items:flex-start}
   .filter{width:100%}
-  .filter button{flex:1;padding:9px 8px;font-size:13px}
+  .filter button{flex:1 1 40%;padding:9px 8px;font-size:12.5px}
   .trust__in{grid-template-columns:1fr;gap:6px}
   .m-info{padding:20px}
   .m-info h3{font-size:25px}
